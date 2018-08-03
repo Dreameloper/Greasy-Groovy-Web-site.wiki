@@ -1,1 +1,1 @@
-Welcome to the bong930214 wiki!
+Welcome to the Greasy Groovy wiki!
